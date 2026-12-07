@@ -28,12 +28,3 @@ Currently learning, building, breaking, and figuring things out as I go.
 ## 🌱 currently figuring out
 
 `cybersecurity` → `AI/ML` → `DevOps` → making things work at 2am
-
-<!-- Remove these comment markers AFTER the snake workflow has run once.
-## 🐍 contributions
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kiki-byte-io/Kiki-byte-io/output/snake-dark.svg">
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/Kiki-byte-io/Kiki-byte-io/output/snake.svg">
-</picture>
--->
