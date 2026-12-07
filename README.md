@@ -5,7 +5,7 @@ building > watching tutorials
 
 Currently learning, building, breaking, and figuring things out as I go.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-connect-0A66C2?style=flat-square)](https://www.linkedin.com/in/khushi-kothari-018b45229)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Khushi_Kothari-0A66C2?style=flat-square)](https://www.linkedin.com/in/khushi-kothari-018b45229)
 
 ## 🛡️ what i'm building
 
@@ -28,3 +28,10 @@ Currently learning, building, breaking, and figuring things out as I go.
 ## 🌱 currently figuring out
 
 `cybersecurity` → `AI/ML` → `DevOps` → making things work at 2am
+
+## 🐍 contributions
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Kiki-byte-io/Kiki-byte-io/output/snake-dark.svg">
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/Kiki-byte-io/Kiki-byte-io/output/snake.svg">
+</picture>
